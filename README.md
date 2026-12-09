@@ -1,11 +1,8 @@
-# Dot
 
-<p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/f0bcafb3-122d-431d-80dc-5980bf0ff018"
-    width="500"
-    alt="Dot"
-  />
-  <br />
-  <strong>winter</strong>
-</p>
+# Dot 
+
+\<p align="center">   \<img     src="assets/VIDEO-2026-12-06-07-59-38.gif"     alt="Dot - Winter Animation"     width="400"   /> \</p>
+
+\<p align="center">   \<strong> life\</strong> \</p>
+
+
